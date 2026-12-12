@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Dhruv Vawhle: Software Engineer, Full-Stack Developer, AI, ML and AI Security" />
+  <img src="banner.svg" width="100%" alt="Dhruv Vawhle: Software Engineer, Full-Stack Developer, AI, ML and AI Security" />
 </p>
 
 <p align="center">
@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://dhruvvawhle.vercel.app/"><img src="assets/portfolio.svg" height="36" alt="Portfolio" /></a>
-  <a href="https://dhruvvawhle.vercel.app/assets/aistudio/Dhruv_Vawhle_Resume_29-11-2026_155a5042.pdf"><img src="assets/resume.svg" height="36" alt="Resume" /></a>
-  <a href="https://www.linkedin.com/in/dhruv-vawhle-277b2b2b8"><img src="assets/linkedin.svg" height="36" alt="LinkedIn" /></a>
-  <a href="mailto:dhruvawhle@gmail.com"><img src="assets/email.svg" height="36" alt="Email" /></a>
+  <a href="https://dhruvvawhle.vercel.app/"><img src="/portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://dhruvvawhle.vercel.app//aistudio/Dhruv_Vawhle_Resume_29-11-2026_155a5042.pdf"><img src="/resume.svg" height="36" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/dhruv-vawhle-277b2b2b8"><img src="/linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="mailto:dhruvawhle@gmail.com"><img src="/email.svg" height="36" alt="Email" /></a>
 </p>
 
 ---
@@ -30,7 +30,7 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<p align="center"><img src="assets/promptshield.svg" width="56" alt="PromptShield logo" /></p>
+<p align="center"><img src="/promptshield.svg" width="56" alt="PromptShield logo" /></p>
 <p align="center"><b><a href="https://github.com/DhruvVawhle/PromptShield">PromptShield</a></b></p>
 <p align="center"><sub><b>AI security gateway for LLM apps</b></sub></p>
 <p><sub>• Blocks prompt injection, jailbreaks and PII leaks</sub><br />
@@ -41,7 +41,7 @@
 <p align="center"><a href="https://github.com/DhruvVawhle/PromptShield">Code</a></p>
 </td>
 <td width="33%" valign="top">
-<p align="center"><img src="assets/krishisaathi.svg" width="56" alt="KrishiSaathi logo" /></p>
+<p align="center"><img src="/krishisaathi.svg" width="56" alt="KrishiSaathi logo" /></p>
 <p align="center"><b><a href="https://github.com/DhruvVawhle/KrishiSaathi">KrishiSaathi</a></b></p>
 <p align="center"><sub><b>Farm-to-doorstep marketplace</b></sub></p>
 <p><sub>• Connects farmers directly with buyers</sub><br />
@@ -52,7 +52,7 @@
 <p align="center"><a href="https://github.com/DhruvVawhle/KrishiSaathi">Code</a> · <a href="https://krishisaathi-web.vercel.app/">Live</a></p>
 </td>
 <td width="33%" valign="top">
-<p align="center"><img src="assets/campusai.svg" width="56" alt="CampusAI logo" /></p>
+<p align="center"><img src="/campusai.svg" width="56" alt="CampusAI logo" /></p>
 <p align="center"><b><a href="https://github.com/DhruvVawhle/Campus-AI">CampusAI</a></b></p>
 <p align="center"><sub><b>Voice reception kiosk for SLRTCE</b></sub></p>
 <p><sub>• English, Hindi, Marathi and Hinglish</sub><br />
@@ -70,7 +70,7 @@
 ## Tech Stack
 
 <p align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Vite, Tailwind, Node.js, Express, Flask, FastAPI, MongoDB, Firebase, MySQL, SQLite, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, statsmodels, AWS, Google Cloud, Docker, Vercel, Git, GitHub, VS Code, Postman, ChatGPT, Claude, Claude Code, Gemini, Antigravity, Groq" />
+  <img src="/tech-stack.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Vite, Tailwind, Node.js, Express, Flask, FastAPI, MongoDB, Firebase, MySQL, SQLite, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, statsmodels, AWS, Google Cloud, Docker, Vercel, Git, GitHub, VS Code, Postman, ChatGPT, Claude, Claude Code, Gemini, Antigravity, Groq" />
 </p>
 
 ---
