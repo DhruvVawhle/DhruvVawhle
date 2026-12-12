@@ -1,182 +1,114 @@
-<!-- ===================== HEADER ===================== -->
-
-<h1 align="center">
-  👋 Hi, I'm Dhruv Vawhle
-</h1>
-
 <p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="600" />
-</p>
-
-<h3 align="center">
-  Software Engineer · Full-Stack Developer · AI/ML · AI Security
-</h3>
-
-<p align="center">
-  Final-year B.Tech Information Technology student passionate about building intelligent applications, scalable web platforms, and security-focused software.
+  <img src="assets/banner.svg" width="100%" alt="Dhruv Vawhle: Software Engineer, Full-Stack Developer, AI, ML and AI Security" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DhruvVawhle&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/DhruvVawhle?label=Followers&style=social" alt="GitHub Followers" />
-</p>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Final-year B.Tech Information Technology student.
-- 💻 Interested in full-stack development and software engineering.
-- 🤖 Exploring Artificial Intelligence, Machine Learning, and NLP.
-- 🔐 Interested in AI security, prompt injection detection, and secure AI systems.
-- 🧪 Experience in software testing and quality assurance.
-- 📍 Mumbai, India.
-- 🌐 [Portfolio](https://dhruvvawhle.vercel.app/)
-
----
-
-## 🚀 Featured Projects
-
-### 🛡️ [PromptShield](https://github.com/DhruvVawhle/PromptShield)
-**Enterprise AI Security Gateway & Threat Intelligence Platform**
-
-PromptShield is an AI security platform designed to inspect incoming prompts, detect potential threats, and enforce security policies before requests reach an LLM.
-
-- **Threat Detection:** Identifies prompt injection, jailbreak attempts, system prompt extraction, and other adversarial inputs.
-- **Security Policy Engine:** Applies risk scoring and deterministic actions such as `ALLOW`, `WARN`, `SANITIZE`, and `BLOCK`.
-- **Hybrid AI Gateway:** Integrates Google Gemini and Groq with automatic provider failover.
-- **Audit & Monitoring:** Provides security event tracking, incident management, and tamper-evident audit logs.
-- **Security Dashboard:** Includes threat analytics, system health monitoring, and interactive security documentation.
-
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,firebase,redis" height="32" alt="PromptShield Tech Stack" />
-
-[View Repository](https://github.com/DhruvVawhle/PromptShield)
-
-### 🤖 [CampusAI](https://github.com/DhruvVawhle/Campus-AI)
-**Autonomous Multilingual AI Campus Terminal & Reception Robot**
-
-A multilingual AI-powered campus assistant developed for Shree L. R. Tiwari College of Engineering (SLRTCE), Mumbai.
-
-- **Multilingual Voice Assistant:** Supports English, Hindi, Marathi, and Hinglish through speech recognition and text-to-speech.
-- **Hybrid RAG System:** Uses FAISS-based document retrieval and structured SQLite data to answer campus-related queries.
-- **Interactive Navigation:** Provides indoor wayfinding, SVG-based routes, and QR-based mobile handoff.
-- **3D Robot Interface:** Features an animated avatar with interactive listening and speaking states.
-- **Kiosk Experience:** Includes inactivity reset, microphone status monitoring, and technician diagnostics.
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,python,fastapi,sqlite" height="32" alt="CampusAI Tech Stack" />
-
-[View Repository](https://github.com/DhruvVawhle/Campus-AI) · [Backend Repository](https://github.com/jayeshtiwari-ai/CampusAI)
-
----
-
-## 🧩 Other Projects
-
-### 🌾 [KrishiSaathi](https://github.com/DhruvVawhle/KrishiSaathi)
-Farm-to-market agricultural marketplace featuring crop price forecasting using ARIMA.  
-[Live Demo](https://krishisaathi-web.vercel.app/)
-
-### 🧠 [Brain Tumor Detection](https://github.com/DhruvVawhle/brain-tumor-detection)
-Deep learning-based brain tumor classification using MRI images, ResNet18, and Grad-CAM explainability. Achieved 94.75% accuracy.  
-[Live Demo](https://brain-tumor-detection-xai.streamlit.app/)
-
-### 🎬 [CineSense](https://github.com/DhruvVawhle/IMDB-Movie-Review-Sentiment-Analysis)
-Movie review sentiment analysis using machine learning and deep learning models, with LIME-based explainability. Achieved 89.78% accuracy.  
-[Live Demo](https://cinesense-review.streamlit.app/)
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" alt="Languages" />
-</p>
-
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="Frontend Technologies" />
-</p>
-
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi" alt="Backend Technologies" />
-</p>
-
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,sqlite" alt="Databases" />
-</p>
-
-### AI & Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,python" alt="AI and ML" />
-</p>
-
-### Cloud & Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,vercel,git,github,vscode" alt="Development Tools" />
-</p>
-
----
-
-## 🎯 Areas of Interest
-
-- Full-Stack Development
-- Artificial Intelligence & Machine Learning
-- AI Security & Cybersecurity
-- Software Testing & Quality Assurance
-- Cloud Computing
-- Scalable Software Systems
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DhruvVawhle&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvVawhle&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  Final-year B.Tech IT student in Mumbai. I build full-stack web apps, applied ML tools and practical AI security systems.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=DhruvVawhle&theme=nightowl&hide_border=true" alt="GitHub Streak" width="70%" />
+  <a href="https://dhruvvawhle.vercel.app/"><img src="assets/portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://dhruvvawhle.vercel.app/assets/aistudio/Dhruv_Vawhle_Resume_29-11-2026_155a5042.pdf"><img src="assets/resume.svg" height="36" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/dhruv-vawhle-277b2b2b8"><img src="assets/linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="mailto:dhruvawhle@gmail.com"><img src="assets/email.svg" height="36" alt="Email" /></a>
 </p>
 
 ---
 
-## 🌐 Connect With Me
+## Highlights
+
+- Govt. of India software copyright for KrishiSaathi (SW-2026024057)
+- Smart India Hackathon 2025 finalist
+- 3 internships across web development and software testing
+- B.Tech IT with Data Science Honours, SLRTCE (University of Mumbai), class of 2027
+- Open to SDE, Full-Stack and AI/ML Engineer roles
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<p align="center"><img src="assets/promptshield.svg" width="56" alt="PromptShield logo" /></p>
+<p align="center"><b><a href="https://github.com/DhruvVawhle/PromptShield">PromptShield</a></b></p>
+<p align="center"><sub><b>AI security gateway for LLM apps</b></sub></p>
+<p><sub>• Blocks prompt injection, jailbreaks and PII leaks</sub><br />
+<sub>• Rule checks in under 15 ms</sub><br />
+<sub>• Gemini and Groq failover</sub><br />
+<sub>• HMAC audit logs and RBAC</sub></p>
+<p align="center"><sub>Next.js · TypeScript · Tailwind · Firestore · Redis · Groq · Gemini</sub></p>
+<p align="center"><a href="https://github.com/DhruvVawhle/PromptShield">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<p align="center"><img src="assets/krishisaathi.svg" width="56" alt="KrishiSaathi logo" /></p>
+<p align="center"><b><a href="https://github.com/DhruvVawhle/KrishiSaathi">KrishiSaathi</a></b></p>
+<p align="center"><sub><b>Farm-to-doorstep marketplace</b></sub></p>
+<p><sub>• Connects farmers directly with buyers</sub><br />
+<sub>• ARIMA price forecasts on 18,300+ records</sub><br />
+<sub>• Express microservices with Python</sub><br />
+<sub>• Razorpay and GST e-invoicing</sub></p>
+<p align="center"><sub>React · Node.js · Express · MongoDB · Firebase · Python</sub></p>
+<p align="center"><a href="https://github.com/DhruvVawhle/KrishiSaathi">Code</a> · <a href="https://krishisaathi-web.vercel.app/">Live</a></p>
+</td>
+<td width="33%" valign="top">
+<p align="center"><img src="assets/campusai.svg" width="56" alt="CampusAI logo" /></p>
+<p align="center"><b><a href="https://github.com/DhruvVawhle/Campus-AI">CampusAI</a></b></p>
+<p align="center"><sub><b>Voice reception kiosk for SLRTCE</b></sub></p>
+<p><sub>• English, Hindi, Marathi and Hinglish</sub><br />
+<sub>• FAISS RAG with SQLite data</sub><br />
+<sub>• Animated 3D avatar</sub><br />
+<sub>• SVG floor maps and QR handoff</sub></p>
+<p align="center"><sub>Next.js · TypeScript · Python · FastAPI · FAISS · SQLite · Groq</sub></p>
+<p align="center"><a href="https://github.com/DhruvVawhle/Campus-AI">Code</a> · <a href="https://github.com/jayeshtiwari-ai/CampusAI">Backend</a></p>
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
 
 <p align="center">
-  <a href="mailto:dhruvawhle@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" width="40" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/dhruvvawhle">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" width="40" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/DhruvVawhle">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://dhruvvawhle.vercel.app/">
-    <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" width="40" alt="Portfolio" />
-  </a>
+  <img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Vite, Tailwind, Node.js, Express, Flask, FastAPI, MongoDB, Firebase, MySQL, SQLite, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, statsmodels, AWS, Google Cloud, Docker, Vercel, Git, GitHub, VS Code, Postman, ChatGPT, Claude, Claude Code, Gemini, Antigravity, Groq" />
+</p>
+
+---
+
+## Certifications
+
+<details>
+<summary><b>View certifications</b></summary>
+<br />
+
+- **Anthropic:** Claude Code in Action (2026)
+- **IBM SkillsBuild:** Granite Summarization (2026)
+- **Google Cloud:** Intro to Generative AI (2025), Data Transformation (2025), Security in the World of AI (2026)
+- **Cisco Networking Academy:** Intro to Data Science (2025)
+- **Infosys Springboard:** Basics of Python (2025)
+- **Edunet · AICTE · Shell:** Green Skills & AI (2026)
+- **NxtWave:** Generative AI Workshop (2025)
+
+</details>
+
+---
+
+<details>
+<summary><b>GitHub activity</b></summary>
+<br />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DhruvVawhle&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvVawhle&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=DhruvVawhle&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhruvVawhle/DhruvVawhle/output/github-snake-dark.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/DhruvVawhle/DhruvVawhle/output/github-snake.svg" width="100%" />
 </picture>
 
-<p align="center">
-  <b>Build. Learn. Secure. Ship.</b>
-</p>
-
-<p align="center">
-  Thanks for visiting my profile! 🚀
-</p>
-
-<p align="center">
-  <sub>Dhruv Vawhle · Software Engineer & Applied AI Developer · Mumbai, India</sub>
-</p>
+</details>
