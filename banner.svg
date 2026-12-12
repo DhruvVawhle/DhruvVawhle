@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200">
+<style>.l{stroke-dasharray:776;animation:d 1.2s cubic-bezier(.16,1,.3,1) both}@keyframes d{from{stroke-dashoffset:776}}@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
+<rect x=".5" y=".5" width="839" height="199" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="32" y="32" width="48" height="48" rx="10" fill="#f0f6fc"/>
+<text x="56" y="63" text-anchor="middle" font-size="20" font-weight="700" fill="#0d1117" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">DV</text>
+<text x="32" y="130" font-size="44" font-weight="700" letter-spacing="-1" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dhruv Vawhle</text>
+<path class="l" d="M32 148H808" stroke="#58a6ff" stroke-width="2"/>
+<text x="32" y="176" font-size="17" fill="#9da7b3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Software Engineer  /  Full-Stack Developer  /  AI, ML and AI Security</text>
+</svg>
