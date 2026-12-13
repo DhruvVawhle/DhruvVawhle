@@ -70,7 +70,7 @@
 ## Tech Stack
 
 <p align="center">
-  <img src="/tech-stack.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Vite, Tailwind, Node.js, Express, Flask, FastAPI, MongoDB, Firebase, MySQL, SQLite, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, statsmodels, AWS, Google Cloud, Docker, Vercel, Git, GitHub, VS Code, Postman, ChatGPT, Claude, Claude Code, Gemini, Antigravity, Groq" />
+  <img src="/tech-stack.svg" width="100%" alt="Tech stack: Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Vite, Tailwind, Node.js, Express, Flask, FastAPI, MongoDB, Firebase, MySQL, SQLite, PyTorch, TensorFlow, scikit-learn, pandas, NumPy, statsmodels, AWS, Google Cloud, Docker, Vercel, Git, GitHub, VS Code, Postman, ChatGPT, Claude, Claude Code, Gemini, Antigravity, Groq, OpenCode" />
 </p>
 
 ---
