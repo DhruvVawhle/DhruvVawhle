@@ -38,7 +38,7 @@
 <sub>• Gemini and Groq failover</sub><br />
 <sub>• HMAC audit logs and RBAC</sub></p>
 <p align="center"><sub>Next.js · TypeScript · Tailwind · Firestore · Redis · Groq · Gemini</sub></p>
-<p align="center"><a href="https://github.com/DhruvVawhle/PromptShield">Code</a></p>
+<p align="center"><a href="https://github.com/DhruvVawhle/PromptShield">Code</a> · <a href="https://promptshield-guard.vercel.app/">Live</a></p>
 </td>
 <td width="33%" valign="top">
 <p align="center"><img src="/krishisaathi.svg" width="56" alt="KrishiSaathi logo" /></p>
